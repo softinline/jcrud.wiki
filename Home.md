@@ -1,6 +1,16 @@
-Welcome to the jcrud wiki!
+Softinline jCrud package
 
-with softinline jcrud, you can create easy datatables and forms from json files like this !! enjoy
+With Softinline Jcrud, you can create easy datatables (using yajra/datatables) and forms from json files!! enjoy
+
+- Use our 2 basic components (jform and jtable) (jsonForm and jsonTable)
+- All definition is in json files like sample below.
+- Create diferent input fields like text, field, email, password, number, textarea, checkbox, editor, date, datetime, etc...
+- Define required or disabled attributes.
+- Show some fields depends on parent field value (show / hide divs with more fields).
+- Generate select elements from methods in parent controller automatically.
+- Envolve each Database action in a transaction by default.
+- Override default layout for display jform and jtable using wrapper attribute.
+- Much more 
 
 ```json
 {

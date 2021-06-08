@@ -118,4 +118,4 @@ with softinline jcrud, you can create easy datatables and forms from json files 
             }
         }
     }
-}```
+}`

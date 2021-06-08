@@ -2,7 +2,8 @@ Welcome to the jcrud wiki!
 
 with softinline jcrud, you can create easy datatables and forms from json files like this !! enjoy
 
-`{
+```json
+{
     "admin-users":{
         "model":"User",            
         "title":"users",
@@ -117,4 +118,4 @@ with softinline jcrud, you can create easy datatables and forms from json files 
             }
         }
     }
-}`
+}```
